@@ -1,0 +1,6 @@
+# Copy to application-local.yml and adjust credentials
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/watchcart
+    username: your_mysql_user
+    password: your_mysql_password
