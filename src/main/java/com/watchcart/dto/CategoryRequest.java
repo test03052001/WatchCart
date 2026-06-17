@@ -5,6 +5,7 @@ import jakarta.validation.constraints.Size;
 
 public class CategoryRequest {
 
+    @NotBlank // Required so JPA never inserts a null category name.
     @Size(max = 100)
     private String name;
 
